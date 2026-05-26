@@ -1,0 +1,1 @@
+import React from 'react';function BudgetingTool() {return (<div className='card'><h2>Budgeting Tool</h2><p>Set budget targets for each category</p></div>);}

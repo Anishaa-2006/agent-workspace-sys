@@ -1,0 +1,1 @@
+.calculator-container { background-color: #1E293B; border: 1px solid #2F3A4B; padding: 2rem; border-radius: 1rem; box-shadow: 0 0 10px rgba(0, 0, 0, 0.2); }

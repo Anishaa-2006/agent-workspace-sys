@@ -1,0 +1,1 @@
+const convertUnits = (units) => {if (units === 'celsius') {return '°C';} else {return '°F';}};

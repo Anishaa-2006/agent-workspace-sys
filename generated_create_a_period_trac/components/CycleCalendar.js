@@ -1,0 +1,1 @@
+import React from 'react'; const CycleCalendar = () => { return <div className='cycle-calendar'><h2>Cycle Calendar</h2><table><thead><tr><th>Date</th><th>Flow</th><th>Symptoms</th></tr></thead><tbody><tr><td>2024-09-16</td><td>Light</td><td>None</td></tr></tbody></table></div>; }; export default CycleCalendar;

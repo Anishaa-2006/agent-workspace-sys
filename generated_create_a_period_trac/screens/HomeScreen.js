@@ -1,0 +1,1 @@
+import React from 'react'; import CycleCalendar from '../components/CycleCalendar'; const HomeScreen = () => { return <div className='home-screen'><h1>Welcome to the Period Tracker App</h1><CycleCalendar /></div>; }; export default HomeScreen;

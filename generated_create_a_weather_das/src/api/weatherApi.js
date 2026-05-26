@@ -1,0 +1,1 @@
+import axios from 'axios';const API_KEY = 'YOUR_OPENWEATHERMAP_API_KEY';const getWeatherData = async (location) => {const response = await axios.get(`https://api.openweathermap.org/data/2.5/weather?q=${location}&units=metric&appid=${API_KEY}`);return response.data;};export { getWeatherData };

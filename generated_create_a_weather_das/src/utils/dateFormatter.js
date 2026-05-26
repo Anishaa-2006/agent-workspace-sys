@@ -1,0 +1,1 @@
+import moment from 'moment';const formatDate = (date) => {return moment(date).format('MMMM D, YYYY');};export { formatDate };

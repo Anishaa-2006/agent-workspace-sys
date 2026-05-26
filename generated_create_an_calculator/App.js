@@ -1,0 +1,1 @@
+import React from 'react'; import CalculatorKeyboard from './components/CalculatorKeyboard.js'; function App() { return ( <div className='container'> <CalculatorKeyboard /> </div> ); } export default App;

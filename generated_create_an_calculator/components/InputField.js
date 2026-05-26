@@ -1,0 +1,1 @@
+<input type='text' className='w-full p-4 rounded-2xl bg-slate-900/60 border border-slate-800 text-white font-medium text-3xl' placeholder='Enter a mathematical expression' />

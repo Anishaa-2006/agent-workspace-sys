@@ -1,0 +1,1 @@
+import React from 'react'; import { render, fireEvent, waitFor } from '@testing-library/react'; import InputField from '../InputField.js'; test('InputField renders correctly', () => { const { getByPlaceholderText } = render(<InputField />); expect(getByPlaceholderText('Enter a mathematical expression')).toBeInTheDocument(); });

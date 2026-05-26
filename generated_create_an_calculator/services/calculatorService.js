@@ -1,0 +1,1 @@
+import { add, subtract, multiply, divide } from '../utils/math.js'; export function calculate(expression) { try { return eval(expression); } catch (error) { handleError(error); } }

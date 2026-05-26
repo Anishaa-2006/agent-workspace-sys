@@ -1,0 +1,1 @@
+import React from 'react';function ReportsAndAnalytics() {return (<div className='card'><h2>Reports and Analytics</h2><p>Visual representations of spending trends and financial health</p></div>);}

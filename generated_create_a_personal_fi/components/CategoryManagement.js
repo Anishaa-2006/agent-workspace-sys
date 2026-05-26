@@ -1,0 +1,1 @@
+import React from 'react';function CategoryManagement() {return (<div className='card'><h2>Category Management</h2><p>Ability to add, edit, and delete expense categories</p></div>);}

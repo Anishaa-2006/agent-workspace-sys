@@ -1,0 +1,1 @@
+import React from 'react';function TransactionLog() {return (<div className='card'><h2>Transaction Log</h2><p>List of all transactions with date, amount, category, and type</p></div>);}

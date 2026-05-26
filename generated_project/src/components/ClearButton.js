@@ -1,0 +1,1 @@
+import React from 'react';import './ClearButton.css';const ClearButton = () => {const handleButtonClick = () => {console.log('Clear button clicked');};return (<button className="clear-button" onClick={handleButtonClick}>C</button>);};export default ClearButton;

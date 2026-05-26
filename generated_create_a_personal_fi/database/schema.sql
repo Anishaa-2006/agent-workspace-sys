@@ -1,0 +1,1 @@
+CREATE TABLE users (id INT PRIMARY KEY, name VARCHAR(255), email VARCHAR(255));CREATE TABLE transactions (id INT PRIMARY KEY, user_id INT, date DATE, amount DECIMAL(10, 2), category VARCHAR(255), type VARCHAR(255));CREATE TABLE categories (id INT PRIMARY KEY, name VARCHAR(255));CREATE TABLE budgets (id INT PRIMARY KEY, user_id INT, category_id INT, target DECIMAL(10, 2));

@@ -1,0 +1,1 @@
+import React from 'react';function AlertsAndNotifications() {return (<div className='card'><h2>Alerts and Notifications</h2><p>Customizable notifications for overspending, low balance, etc.</p></div>);}

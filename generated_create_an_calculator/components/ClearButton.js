@@ -1,0 +1,1 @@
+<button className='bg-gray-600 hover:bg-gray-500 text-white font-medium rounded-xl px-6 py-3 transition-all duration-200 transform hover:-translate-y-0.5'>Clear</button>

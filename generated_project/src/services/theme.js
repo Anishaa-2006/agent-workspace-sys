@@ -1,0 +1,1 @@
+export const toggleDarkMode = () => {const darkMode = localStorage.getItem('darkMode');if (darkMode === 'true') {document.documentElement.classList.remove('dark-mode');localStorage.setItem('darkMode', 'false');} else {document.documentElement.classList.add('dark-mode');localStorage.setItem('darkMode', 'true');}}

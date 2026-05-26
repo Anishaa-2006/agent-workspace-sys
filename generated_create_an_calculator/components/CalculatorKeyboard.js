@@ -1,0 +1,1 @@
+<div className='flex flex-wrap justify-center p-8 rounded-2xl bg-slate-900/60 border border-slate-800 shadow-2xl'><InputField /><NumberButton /><OperatorButton /><EqualsButton /><ClearButton /><ResultDisplay /><MemoryButton /></div>

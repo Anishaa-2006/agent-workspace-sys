@@ -1,0 +1,1 @@
+import React, { useState } from 'react';import './InputField.css';const InputField = () => {const [input, setInput] = useState('');const handleInputChange = (e) => {setInput(e.target.value);};return (<input type="text" value={input} onChange={handleInputChange} className="input-field" />);};export default InputField;

@@ -1,0 +1,1 @@
+import React from 'react';const CurrentWeather = ({ weatherData, units }) => {return (<section className="current-weather"><h2>Current Weather</h2><p>Temperature: {weatherData.temp} {units === 'celsius' ? '°C' : '°F'}</p><p>Condition: {weatherData.condition}</p><p>Location: {weatherData.location}</p></section>);};export default CurrentWeather;

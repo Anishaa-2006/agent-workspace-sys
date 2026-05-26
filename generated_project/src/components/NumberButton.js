@@ -1,0 +1,1 @@
+import React from 'react';import './NumberButton.css';const NumberButton = ({ number }) => {const handleButtonClick = () => {console.log(`Button ${number} clicked`);};return (<button className="number-button" onClick={handleButtonClick}>{number}</button>);};export default NumberButton;

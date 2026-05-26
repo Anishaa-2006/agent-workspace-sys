@@ -1,0 +1,1 @@
+import React from 'react';const LoadingIndicator = ({ loading }) => {if (!loading) return null;return (<div className="loading-indicator"><p>Loading...</p></div>);};export default LoadingIndicator;

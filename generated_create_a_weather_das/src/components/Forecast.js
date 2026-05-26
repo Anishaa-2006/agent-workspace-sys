@@ -1,0 +1,1 @@
+import React from 'react';const Forecast = ({ weatherData, units }) => {return (<section className="forecast"><h2>5-Day Forecast</h2><ul>{weatherData.forecast.map((forecast, index) => (<li key={index}>{forecast.date} - {forecast.temp} {units === 'celsius' ? '°C' : '°F'} - {forecast.condition}</li>))}</ul></section>);};export default Forecast;

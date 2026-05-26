@@ -1,0 +1,1 @@
+import { calculate } from '../calculatorService.js'; test('calculate function works correctly', () => { expect(calculate('2 + 3')).toBe(5); });

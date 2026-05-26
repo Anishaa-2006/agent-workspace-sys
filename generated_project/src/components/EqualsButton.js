@@ -1,0 +1,1 @@
+import React from 'react';import './EqualsButton.css';const EqualsButton = () => {const handleButtonClick = () => {console.log('Equals button clicked');};return (<button className="equals-button" onClick={handleButtonClick}>=</button>);};export default EqualsButton;

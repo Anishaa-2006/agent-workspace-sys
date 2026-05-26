@@ -1,0 +1,1 @@
+export class CalculatorModel { constructor() { this.expression = ''; this.result = ''; } }

@@ -1,0 +1,1 @@
+import React from 'react'; const SymptomTracker = () => { return <div className='symptom-tracker'><h2>Symptom Tracker</h2><table><thead><tr><th>Date</th><th>Symptom</th><th>Severity</th></tr></thead><tbody><tr><td>2024-09-16</td><td>Cramps</td><td>Mild</td></tr></tbody></table></div>; }; export default SymptomTracker;

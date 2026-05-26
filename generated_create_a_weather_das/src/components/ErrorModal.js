@@ -1,0 +1,1 @@
+import React from 'react';const ErrorModal = ({ error }) => {if (!error) return null;return (<div className="error-modal"><p>Error: {error.message}</p><button onClick={() => {}}>Close</button></div>);};export default ErrorModal;

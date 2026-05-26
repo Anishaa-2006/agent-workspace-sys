@@ -1,0 +1,1 @@
+const toggleDarkMode = () => {const darkMode = localStorage.getItem('darkMode');if (darkMode === 'true') {document.body.classList.remove('dark-mode');localStorage.setItem('darkMode', 'false');} else {document.body.classList.add('dark-mode');localStorage.setItem('darkMode', 'true');}};

@@ -1,0 +1,1 @@
+import React from 'react';import './OperatorButton.css';const OperatorButton = ({ operator }) => {const handleButtonClick = () => {console.log(`Operator ${operator} clicked`);};return (<button className="operator-button" onClick={handleButtonClick}>{operator}</button>);};export default OperatorButton;

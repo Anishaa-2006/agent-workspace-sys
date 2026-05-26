@@ -1,0 +1,1 @@
+.container { max-width: 800px; margin: 0 auto; padding: 8rem; } body { background-color: #0B0F19; color: #fff; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }

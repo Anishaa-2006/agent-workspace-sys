@@ -1,0 +1,1 @@
+import React from 'react';function Dashboard() {return (<div className='card'><h2>Dashboard</h2><p>Overview of income, expenses, and savings</p></div>);}

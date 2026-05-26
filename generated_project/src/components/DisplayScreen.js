@@ -1,0 +1,1 @@
+import React from 'react';import './DisplayScreen.css';const DisplayScreen = () => {return (<div className="display-screen">0</div>);};export default DisplayScreen;

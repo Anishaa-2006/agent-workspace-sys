@@ -1,0 +1,1 @@
+export function storeData(data) { localStorage.setItem('data', JSON.stringify(data)); } export function retrieveData() { return JSON.parse(localStorage.getItem('data')); }
